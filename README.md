@@ -12,6 +12,10 @@
 
 Nexpell is a modular content management system for community websites. This repository contains historical public Core source, not a current release package.
 
+## Current official website (live capture, 2026-12-09)
+
+![Nexpell official website homepage captured on 2026-12-09](assets/screenshots/nexpell.de-homepage-2026-12-09.png)
+
 ## Features
 
 - Modular CMS core and administration area

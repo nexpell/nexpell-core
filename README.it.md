@@ -12,6 +12,10 @@
 
 Nexpell è un sistema di gestione dei contenuti modulare per siti community. Questo repository contiene codice sorgente storico pubblico del Core, non un pacchetto di release attuale.
 
+## Sito ufficiale attuale (acquisizione live del 09/12/2026)
+
+![Homepage del sito ufficiale Nexpell acquisita il 09/12/2026](assets/screenshots/nexpell.de-homepage-2026-12-09.png)
+
 ## Funzionalità
 
 - Core CMS modulare e area di amministrazione
