@@ -10,8 +10,7 @@ Nexpell is a modular content management system for community websites. This repo
 ## Project status
 
 - GitHub Releases in this repository currently contain no installable release packages.
-- Build 6 will not be republished. No Build 7 source or unpublished feature is included here.
-- Do not install or update a production site from the moving `main` branch. Use an officially announced package and its matching installation/update instructions only.
+- Build 6 will not be republished.\r?\n- Do not install or update a production site from the moving `main` branch. Use an officially announced package and its matching installation/update instructions only.
 - Compatibility and minimum system requirements must be taken from the documentation attached to a specific approved release. The legacy requirements below are not a current Nexpell 2.0 support statement.
 
 ## Installation and updates
