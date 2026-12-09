@@ -1,25 +1,35 @@
 # Nexpell CMS Core
 
+[English](README.md) | [Deutsch](README.de.md) | [Italiano](README.it.md)
+
 <p align="center">
-<table><tr><td align="center" bgcolor="#111318"><img src="assets/brand/nexpell-logo.png" alt="Nexpell" width="360"></td></tr></table>
-<br><img src="assets/brand/nexpell-icon.png" alt="Nexpell icon" width="64">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/logo-light.png">
+    <img alt="Nexpell" src="assets/brand/logo-light.png" width="72%">
+  </picture>
 </p>
 
-Nexpell is a modular content management system for community websites. This repository is the **historical public core source**; it is not a current release download endpoint.
+Nexpell is a modular content management system for community websites. This repository contains historical public Core source, not a current release package.
 
-## Project status
+## Features
 
-- GitHub Releases in this repository currently contain no installable release packages.
-- Build 6 will not be republished.\r?\n- Do not install or update a production site from the moving `main` branch. Use an officially announced package and its matching installation/update instructions only.
-- Compatibility and minimum system requirements must be taken from the documentation attached to a specific approved release. The legacy requirements below are not a current Nexpell 2.0 support statement.
+- Modular CMS core and administration area
+- User, role and permission management
+- Extensible module and template architecture
+- Website and community content tools
+
+## Version and compatibility
+
+Historical source only. No current release compatibility matrix or installable GitHub package is published here. Build 6 will not be republished. Do not deploy from the moving main branch.
 
 ## Installation and updates
 
-There is no current supported installation package published through this repository. Do not copy this source tree over an existing installation. When a supported release is made available, follow its official installer and upgrade guide and keep a verified backup before updating.
+There is currently no supported installation or update package in this repository. Use only a specifically announced package from the official website, together with matching instructions and a verified backup. Never copy this source tree over a production installation.
 
 ## License
 
-The core source is distributed under [GNU GPL v3](licenses/license.txt). Third-party components may have additional notices in their respective directories.
+The Core is licensed under GNU GPL v3; see [licenses/license.txt](licenses/license.txt). Third-party components may have separate terms.
 
 ## Links
 
