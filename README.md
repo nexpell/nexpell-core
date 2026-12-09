@@ -28,5 +28,3 @@ The core source is distributed under [GNU GPL v3](licenses/license.txt). Third-p
 - [English site](https://www.nexpell.de/en/)
 - [Italian site](https://www.nexpell.de/it/)
 - [Support forum](https://www.nexpell.de/de/forum)
-
-Current screenshots will be added after a fresh browser capture of the live site is available; no historical image is presented as a current screenshot.
